@@ -1,0 +1,24 @@
+#include <windows.h>
+IDI_ICON1 ICON "@ICON_FILE@"
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION @PROJECT_VERSION_MAJOR@,@PROJECT_VERSION_MINOR@,@PROJECT_VERSION_PATCH@,@WINDOWS_REVISION@
+PRODUCTVERSION @PROJECT_VERSION_MAJOR@,@PROJECT_VERSION_MINOR@,@PROJECT_VERSION_PATCH@,@WINDOWS_REVISION@
+FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "LitterPlayer"
+            VALUE "FileVersion", "@APP_VERSION@"
+            VALUE "InternalName", "LitterPlayer"
+            VALUE "OriginalFilename", "LitterPlayer.exe"
+            VALUE "ProductName", "LitterPlayer"
+            VALUE "ProductVersion", "@APP_VERSION@"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

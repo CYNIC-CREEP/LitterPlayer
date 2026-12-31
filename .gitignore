@@ -1,0 +1,21 @@
+.tools/
+build*/
+dist/
+*.user
+.cache/
+__pycache__/
+
+# Keep archived pre-release screenshots and local test exports out of public commits.
+/docs/*
+!/docs/release-*
+!/docs/BUILD.md
+!/docs/TEST-*.md
+!/docs/fullscreen-investigation.md
+!/docs/github-player-references.md
+*.ini
+*.log
+.env
+.env.*
+*.pfx
+*.key
+*.pem

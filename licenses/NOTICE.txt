@@ -1,0 +1,19 @@
+LitterPlayer | 第三方组件 / Third-party notices
+
+Qt 6.8.3 (MSVC 2022 x64), The Qt Company and contributors.
+Qt libraries are dynamically linked. Qt source archives and notices:
+https://download.qt.io/archive/qt/6.8/6.8.3/submodules/
+https://code.qt.io/cgit/qt/qtbase.git/tree/LICENSES?h=v6.8.3
+
+mpv and FFmpeg, the mpv/FFmpeg projects and their contributors.
+The included libmpv-2.dll is provided in the mpv-dev-x86_64 build
+mpv-dev-x86_64-20261210-git-afd386480c.7z
+https://github.com/shinchiro/mpv-winbuild-cmake/releases/tag/20261210
+https://github.com/mpv-player/mpv/tree/afd386480c
+https://github.com/FFmpeg/FFmpeg/tree/a08586ab6
+https://github.com/shinchiro/mpv-winbuild-cmake/tree/20261210/packages
+The corresponding upstream notices and GNU license texts accompany this build.
+MSVC runtime libraries © Microsoft Corporation.
+
+发行说明、依赖来源与版本 / Release information and corresponding upstream source links
+https://github.com/CYNIC-CREEP/LitterPlayer/blob/v0.1.0/THIRD_PARTY.md
